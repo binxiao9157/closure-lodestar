@@ -1,0 +1,4 @@
+interface:
+  display_name: "Closure Lodestar"
+  short_description: "Fuse Lodestar planning with recursive task closure"
+  default_prompt: "Use $closure-lodestar to manage this complex development task with Lodestar planning and recursive closure."

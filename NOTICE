@@ -1,0 +1,17 @@
+Closure Lodestar
+================
+
+Closure Lodestar is licensed under the MIT License. See `LICENSE`.
+
+This project contains source-level adaptations of components originally from
+`recursive-closure-skill`, including the ledger state machine, dashboard
+renderer, and worker instruction structure. Those portions were absorbed into
+Closure Lodestar-owned paths and adapted for the Closure Lodestar workflow.
+
+The original `recursive-closure-skill` code was distributed under the MIT
+License. Its original copyright and permission notice are preserved in:
+
+`references/recursive-closure-license.txt`
+
+When redistributing Closure Lodestar, keep both `LICENSE` and this `NOTICE`,
+and keep `references/recursive-closure-license.txt` with the source tree.

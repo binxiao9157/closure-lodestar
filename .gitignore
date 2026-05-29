@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+*.log
+
+/.complex-problems/
+/.closure-lodestar/
+/task_plan.md
+/findings.md
+/progress.md
+/docs/plans/
